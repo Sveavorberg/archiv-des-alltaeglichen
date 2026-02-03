@@ -1,0 +1,315 @@
+html {
+    background-color: #EFE3CCff;
+}
+
+h1, h2, h3 {
+  font-family: "Courier New";
+  font-weight: normal;
+}
+
+h1 {
+  font-size: 40px;
+  padding-bottom: 10px;
+}
+
+h2 {
+  font-size: 25px;
+  color: #00B6B6;
+}
+
+body {
+  font-family: Helvetica;
+  color: #020402ff;
+  padding-left: 70px;
+  padding-right: 70px;
+  font-size: 14px;
+  padding-bottom: 400px;
+}
+
+strong {
+  transition: color 500ms ease;
+}
+
+strong:hover {
+  color: #00D3D4;
+}
+
+.navigation a {
+  text-decoration: none;
+  line-height: 2;
+  color: #020402ff;
+  transition: color 200ms ease;
+}
+
+.navigation a:visited {
+  color: #020402ff;
+}
+
+.navigation a:hover {
+  color: #805A69;
+  cursor: pointer;
+  opacity: 1;
+}
+
+
+li {
+  list-style: none;
+}
+
+.navigation {
+  background-color: #F4ABC9;
+  border-radius: 12px;
+}
+
+.navigation ul {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+
+h1 {
+  padding-top: 40px;
+}
+
+.home1 {
+  width: 100%;
+  height: auto;
+  padding-bottom: 20px;
+}
+
+.beschreibung {
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 30px;
+}
+
+.between {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+}
+
+.home2 { 
+  width: 60%;
+  height: auto;
+}
+
+.sehen {
+  transition: color 500ms ease;
+}
+
+.sehen:hover {
+  color: #00D3D4;
+}
+
+
+.ablauf {
+  padding-top: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 20px;
+}
+
+.mannheim {
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.home3 { 
+  width: 50%;
+  max-width: 600px;
+  height: auto;
+}
+
+.mannheimtext {
+flex: 1;
+}
+
+
+.fundstuecke {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+details > summary {
+  list-style: none;
+}
+
+details[open] summary {
+  margin-bottom: 20px;
+}
+
+.produktliste {
+  margin-top: 60px;
+}
+
+.button { 
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #9AE1DA;
+  display: inline-block;
+}
+
+.produkt {
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+}
+
+.produkt img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: #00D3D4;
+  padding: 5px;
+}
+
+.produkt h3 {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+a {
+  text-decoration: none;
+  line-height: 2;
+  color: #020402ff;
+  transition: color 200ms ease;
+}
+
+a:visited {
+  color: #009999;
+}
+
+a:hover {
+  color: #00D3D4;
+  cursor: pointer;
+  opacity: 1;
+}
+
+.svea {
+  width: 100%;
+  height: auto;
+}
+
+.team {
+  padding-bottom: 50px;
+}
+
+.team h3 {
+  color: #BB8399;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.team p {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+
+.mitarbeiter {
+  width: 70%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+.oeffnungszeiten table{
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+table th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px  
+}
+
+.gruppenfoto {
+  width: 100%;
+  height: auto;
+}
+
+.ferienzeiten h3 {
+  color: #BB8399;
+  text-align: center;
+}
+
+.zeiten {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.philosophie p, h2 {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.abstand {
+  padding-top: 30px;
+}
+
+.abstand2 {
+  padding-bottom: 20px;
+}
+
+.glaeser {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.glaeserfotos {
+  width: 48%;
+  height: auto;
+}
+
+.philosophie h3 {
+  color: #BB8399;
+  text-align: center;
+}
+
+.impressum {
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.anfang {
+  padding-top: 10px;
+}
+
+.sneaker {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.sneakerfoto {
+  width: 48%;
+  height: auto;
+}
+
+.produktdetails th:first-child,
+.produktdetails td:first-child {
+  width: 20%;
+}
+
+.weiter {
+  margin-top: 80px;
+  text-align: right;
+}
